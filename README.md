@@ -37,3 +37,4 @@ A tech-driven Risk and Fraud Analyst candidate specializing in backend data logi
 ### 📫 Contact & Credentials
 * **Location:** The Gambia
 * **Availability:** Ready for immediate operational roles.
+phone number +2207203554 +2202312654
